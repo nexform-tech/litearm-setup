@@ -6,8 +6,7 @@
 \XeTeXlinebreaklocale "zh"
 \XeTeXlinebreakskip = 0pt plus 1pt
 
-% ===== 强制使用简体中文字形 SourceHan Serif SC（Noto Serif CJK SC 单地区文件），
-% 避免系统 ttc 默认取 JP 面；正文为 11pt（与 A3 参考一致）=====
-\setCJKmainfont[Path=/home/qaz/.local/share/fonts/NotoSerifSC/,
-  UprightFont=NotoSerifCJKSC-Regular.otf,
-  BoldFont=NotoSerifCJKSC-Bold.otf]{LITEARM CJK SC}
+% ===== 强制使用简体中文字形：按字体族名选中 ttc 里的 SC 面，避免默认取 JP 面；
+% 不再硬编码 /home/qaz/ 下的单地区 otf 路径，系统装了 Noto Serif CJK SC 即可。
+% 正文为 11pt（与 A3 参考一致）=====
+\setCJKmainfont{Noto Serif CJK SC}

@@ -161,8 +161,3 @@ litearm-setup/
 
 本仓库遵循 NEXFORM ROBOTICS 的仓库统一规范：agent 操作规则见 [`.nexform-standards.json`](.nexform-standards.json)，
 提交信息使用 Conventional Commits，合并到 `main` 后由 semantic-release 自动发版。
-
-## 许可
-
-Copyright © 2026 NEXFORM ROBOTICS，以
-[Apache License 2.0](LICENSE) 授权。
